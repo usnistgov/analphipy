@@ -14,7 +14,7 @@ References
 
 
 """
-# ruff: file-ignore[invalid-function-name, invalid-argument-name, non-lowercase-variable-in-function]
+# ruff: file-ignore[non-lowercase-function-name, non-lowercase-parameter-name, non-lowercase-variable-in-function]
 
 from __future__ import annotations
 
@@ -480,7 +480,7 @@ class NoroFrenkelPair:
             **kws,
         )
 
-    def eps(self, beta: float | None = None, **kws: Any) -> float:  # ruff:ignore[unused-method-argument]
+    def eps(self, beta: float | None = None, **kws: Any) -> float:  # ruff:ignore[unused-method-parameter]
         """
         Effective square well epsilon.
 

@@ -336,7 +336,7 @@ class HSParams(BaseParams):  # pylint: disable=abstract-method
     def r(self) -> Any:
         return get_r(rmin=0.1 * self.sig, rmax=2 * self.sig, n=100)
 
-    def phi(self, r):  # ruff:ignore[unused-method-argument]
+    def phi(self, r):  # ruff:ignore[unused-method-parameter]
         return phi_hs(self.r, sig=self.sig)
 
     @classmethod
