@@ -238,7 +238,7 @@ def _check_volume_func(
         volume = "1d"
     if isinstance(volume, str):
         if volume == "1d":
-            return lambda x: 1.0  # ruff:ignore[unused-lambda-argument]
+            return lambda x: 1.0  # ruff:ignore[unused-lambda-parameter]
 
         if volume == "2d":
             return lambda x: 2.0 * np.pi * x

@@ -383,7 +383,7 @@ class SquareWell(Analytic):
         return phi
 
 
-def _validate_bounds(self: Any, attribute: Any, bounds: Sequence[float]) -> None:  # ruff:ignore[unused-function-argument]
+def _validate_bounds(self: Any, attribute: Any, bounds: Sequence[float]) -> None:  # ruff:ignore[unused-function-parameter]
     if len(bounds) != 2:  # ruff:ignore[magic-value-comparison]
         msg = "length of bounds must be 2"
         raise ValueError(msg)

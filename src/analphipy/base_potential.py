@@ -2,7 +2,7 @@
 Base classes (:mod:`analphipy.base_potential`)
 ==============================================
 """
-# ruff:file-ignore[unused-method-argument,docstring-extraneous-returns,no-self-use]
+# ruff:file-ignore[unused-method-parameter,extraneous-docstring-returns-section,unused-self]
 
 from __future__ import annotations
 
