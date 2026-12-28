@@ -218,7 +218,7 @@ class LennardJonesNM(Analytic):
         r = np.array(r)
 
         x = self.sig / r
-        return self._prefac * (x**self.n - x**self.m)
+        return self._prefac * (x**self.n - x**self.m)  # type: ignore[no-any-return]
 
     @docfiller.inherit(Analytic.dphidr)
     @override
@@ -229,7 +229,7 @@ class LennardJonesNM(Analytic):
         xn = x**self.n
         xm = x**self.m
 
-        return -self._prefac * (self.n * xn - self.m * xm) / (r)
+        return -self._prefac * (self.n * xn - self.m * xm) / (r)  # type: ignore[no-any-return]
 
 
 @attrs.define(frozen=True)
