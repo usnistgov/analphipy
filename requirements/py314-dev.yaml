@@ -19,7 +19,7 @@ dependencies:
   - mypy>=2.5.0
   - nbclient
   - nbval
-  - nox>=2026.10.20
+  - nox>=2026.12.24
   - numpy
   - pandas
   - pandas-stubs
